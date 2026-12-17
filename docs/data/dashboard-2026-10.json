@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T00:13:35.634046",
+  "generated_at": "2026-12-17T22:12:41.598589",
   "parameters": {
     "radius_km": 25.0,
     "fuel_type": "e5",
@@ -9,13 +9,23 @@
     "window_label": "2026-10"
   },
   "stats": {
-    "station_count": 17949,
-    "price_record_count": 71018754,
-    "brent_price_count": 298,
-    "ingestion_count": 588,
+    "station_count": 17955,
+    "price_record_count": 71231953,
+    "brent_price_count": 303,
+    "ingestion_count": 590,
     "price_date_from": "2026-02-24 23:00:03",
-    "price_date_to": "2026-12-15 22:59:14",
+    "price_date_to": "2026-12-16 22:59:14",
     "recent_ingestions": [
+      {
+        "file_path": "prices/2026-12-16",
+        "ingested_at": "2026-12-17 22:10:59.794524",
+        "row_count": 213199
+      },
+      {
+        "file_path": "stations/2026-12-16",
+        "ingested_at": "2026-12-17 22:10:18.868335",
+        "row_count": 17954
+      },
       {
         "file_path": "prices/2026-12-15",
         "ingested_at": "2026-12-16 08:39:49.831669",
@@ -55,16 +65,6 @@
         "file_path": "stations/2026-12-12",
         "ingested_at": "2026-12-13 07:35:50.180837",
         "row_count": 17946
-      },
-      {
-        "file_path": "prices/2026-12-11",
-        "ingested_at": "2026-12-12 09:41:48.462582",
-        "row_count": 249207
-      },
-      {
-        "file_path": "stations/2026-12-11",
-        "ingested_at": "2026-12-12 09:41:16.587201",
-        "row_count": 17943
       }
     ]
   },
@@ -157,8 +157,8 @@
         },
         {
           "brand": "TOTAL",
-          "avg_increase_cents": 17.793103448275865,
-          "avg_decrease_cents": 2.725848563968669,
+          "avg_increase_cents": 17.79310344827587,
+          "avg_decrease_cents": 2.7258485639686683,
           "avg_increase_speed_min": 660.0600574713458,
           "avg_decrease_speed_min": 236.95557006091542,
           "asymmetry_ratio": 0.3589909242026844
@@ -179,15 +179,15 @@
       "leader_follower": [
         {
           "leader_brand": "ARAL",
-          "follower_brand": "JET",
-          "median_lag_minutes": 1.0333333333333334,
-          "event_count": 32
-        },
-        {
-          "leader_brand": "ARAL",
           "follower_brand": "ESSO",
           "median_lag_minutes": 1.0333333333333334,
           "event_count": 35
+        },
+        {
+          "leader_brand": "ARAL",
+          "follower_brand": "JET",
+          "median_lag_minutes": 1.0333333333333334,
+          "event_count": 32
         },
         {
           "leader_brand": "ARAL",
@@ -249,8 +249,8 @@
         },
         {
           "brand": "TotalEnergies",
-          "avg_increase_cents": 21.475155279503106,
-          "avg_decrease_cents": 2.6425596365013253,
+          "avg_increase_cents": 21.47515527950311,
+          "avg_decrease_cents": 2.6425596365013257,
           "avg_increase_speed_min": 543.1967908903864,
           "avg_decrease_speed_min": 116.92846144135902,
           "asymmetry_ratio": 0.21525985315505008
@@ -347,9 +347,9 @@
       "leader_follower": [
         {
           "leader_brand": "ARAL",
-          "follower_brand": "ESSO",
+          "follower_brand": "TOTAL",
           "median_lag_minutes": 1.0333333333333334,
-          "event_count": 31
+          "event_count": 23
         },
         {
           "leader_brand": "ARAL",
@@ -359,9 +359,9 @@
         },
         {
           "leader_brand": "ARAL",
-          "follower_brand": "TOTAL",
+          "follower_brand": "ESSO",
           "median_lag_minutes": 1.0333333333333334,
-          "event_count": 23
+          "event_count": 31
         },
         {
           "leader_brand": "ARAL",
@@ -525,7 +525,7 @@
         },
         {
           "brand": "Shell",
-          "avg_increase_cents": 19.036363636363635,
+          "avg_increase_cents": 19.03636363636364,
           "avg_decrease_cents": 2.129295475653443,
           "avg_increase_speed_min": 620.9848282829198,
           "avg_decrease_speed_min": 88.58157865639963,
@@ -933,8 +933,8 @@
       {
         "brand": "CLASSIC",
         "is_oligopol": false,
-        "avg_price": 2.2857,
-        "station_count": 175
+        "avg_price": 2.2859,
+        "station_count": 176
       },
       {
         "brand": "NORDOEL",
@@ -949,16 +949,16 @@
         "station_count": 96
       },
       {
+        "brand": "AVIA XPress",
+        "is_oligopol": false,
+        "avg_price": 2.2868,
+        "station_count": 214
+      },
+      {
         "brand": "ORLEN",
         "is_oligopol": false,
         "avg_price": 2.2869,
         "station_count": 91
-      },
-      {
-        "brand": "AVIA XPress",
-        "is_oligopol": false,
-        "avg_price": 2.2869,
-        "station_count": 213
       },
       {
         "brand": "freie Tankstelle",
@@ -985,16 +985,16 @@
         "station_count": 631
       },
       {
-        "brand": "TotalEnergies",
-        "is_oligopol": true,
-        "avg_price": 2.2938,
-        "station_count": 744
-      },
-      {
         "brand": "TotalEnergies Autohof",
         "is_oligopol": false,
         "avg_price": 2.2938,
         "station_count": 53
+      },
+      {
+        "brand": "TotalEnergies",
+        "is_oligopol": true,
+        "avg_price": 2.2938,
+        "station_count": 744
       },
       {
         "brand": "Esso",
@@ -1007,12 +1007,6 @@
         "is_oligopol": true,
         "avg_price": 2.3001,
         "station_count": 1077
-      },
-      {
-        "brand": "Tankstelle",
-        "is_oligopol": false,
-        "avg_price": 2.301,
-        "station_count": 50
       },
       {
         "brand": "bft - Walther",
@@ -1085,8 +1079,8 @@
       {
         "brand": "AVIA XPress",
         "is_oligopol": false,
-        "avg_price": 2.1788,
-        "station_count": 213
+        "avg_price": 2.179,
+        "station_count": 214
       },
       {
         "brand": "Hoyer",
@@ -1163,7 +1157,7 @@
       {
         "brand": "AVIA",
         "is_oligopol": false,
-        "avg_price": 2.1947,
+        "avg_price": 2.1946,
         "station_count": 631
       },
       {
@@ -1173,16 +1167,16 @@
         "station_count": 474
       },
       {
-        "brand": "ORLEN",
-        "is_oligopol": false,
-        "avg_price": 2.1966,
-        "station_count": 91
-      },
-      {
         "brand": "STAR",
         "is_oligopol": false,
         "avg_price": 2.1966,
         "station_count": 482
+      },
+      {
+        "brand": "ORLEN",
+        "is_oligopol": false,
+        "avg_price": 2.1966,
+        "station_count": 91
       },
       {
         "brand": "ESSO",
@@ -1209,16 +1203,16 @@
         "station_count": 76
       },
       {
-        "brand": "TotalEnergies Autohof",
-        "is_oligopol": false,
-        "avg_price": 2.2038,
-        "station_count": 53
-      },
-      {
         "brand": "NORDOEL",
         "is_oligopol": false,
         "avg_price": 2.2038,
         "station_count": 68
+      },
+      {
+        "brand": "TotalEnergies Autohof",
+        "is_oligopol": false,
+        "avg_price": 2.2038,
+        "station_count": 53
       },
       {
         "brand": "freie Tankstelle",
@@ -1235,8 +1229,8 @@
       {
         "brand": "CLASSIC",
         "is_oligopol": false,
-        "avg_price": 2.2086,
-        "station_count": 175
+        "avg_price": 2.2087,
+        "station_count": 176
       },
       {
         "brand": "Shell",
@@ -1249,12 +1243,6 @@
         "is_oligopol": false,
         "avg_price": 2.2157,
         "station_count": 84
-      },
-      {
-        "brand": "Tankstelle",
-        "is_oligopol": false,
-        "avg_price": 2.2159,
-        "station_count": 50
       },
       {
         "brand": "Q1",
@@ -1383,10 +1371,10 @@
     },
     {
       "date": "2026-10-10",
-      "retail_avg": 2.3013154094256265,
+      "retail_avg": 2.301315409425627,
       "brent_eur": 0.7298,
-      "spread": 1.5715154094256265,
-      "spread_z_score": 0.40734181247763723,
+      "spread": 1.571515409425627,
+      "spread_z_score": 0.4073418124776481,
       "is_abnormal": false
     },
     {
@@ -1394,7 +1382,7 @@
       "retail_avg": 2.3042065732710344,
       "brent_eur": 0.7298,
       "spread": 1.5744065732710344,
-      "spread_z_score": 0.4543905813233532,
+      "spread_z_score": 0.45439058132334714,
       "is_abnormal": false
     },
     {
@@ -1402,7 +1390,7 @@
       "retail_avg": 2.2825657230622527,
       "brent_eur": 0.731,
       "spread": 1.5515657230622528,
-      "spread_z_score": -0.13538889475505225,
+      "spread_z_score": -0.13538889475505825,
       "is_abnormal": false
     },
     {
@@ -1410,7 +1398,7 @@
       "retail_avg": 2.2765576701662935,
       "brent_eur": 0.7071,
       "spread": 1.5694576701662935,
-      "spread_z_score": 0.33883394980527637,
+      "spread_z_score": 0.3388339498052699,
       "is_abnormal": false
     },
     {
@@ -1418,15 +1406,15 @@
       "retail_avg": 2.292394050326499,
       "brent_eur": 0.711,
       "spread": 1.581394050326499,
-      "spread_z_score": 0.6435310846062473,
+      "spread_z_score": 0.6435310846062405,
       "is_abnormal": false
     },
     {
       "date": "2026-10-15",
-      "retail_avg": 2.299111339311401,
+      "retail_avg": 2.2991113393114015,
       "brent_eur": 0.7091,
-      "spread": 1.5900113393114013,
-      "spread_z_score": 0.8417697434733067,
+      "spread": 1.5900113393114017,
+      "spread_z_score": 0.8417697434733122,
       "is_abnormal": false
     },
     {
@@ -1434,7 +1422,7 @@
       "retail_avg": 2.2892348841054018,
       "brent_eur": 0.667,
       "spread": 1.6222348841054017,
-      "spread_z_score": 1.573037840983277,
+      "spread_z_score": 1.5730378409832693,
       "is_abnormal": false
     },
     {
@@ -1442,15 +1430,15 @@
       "retail_avg": 2.284797350180229,
       "brent_eur": 0.667,
       "spread": 1.617797350180229,
-      "spread_z_score": 1.325506193204267,
+      "spread_z_score": 1.32550619320426,
       "is_abnormal": false
     },
     {
       "date": "2026-10-18",
-      "retail_avg": 2.2842224446780386,
+      "retail_avg": 2.2842224446780395,
       "brent_eur": 0.667,
-      "spread": 1.6172224446780386,
-      "spread_z_score": 1.2153566562547773,
+      "spread": 1.6172224446780394,
+      "spread_z_score": 1.2153566562547917,
       "is_abnormal": false
     },
     {
@@ -1458,7 +1446,7 @@
       "retail_avg": 2.2828877326454293,
       "brent_eur": 0.6658,
       "spread": 1.6170877326454294,
-      "spread_z_score": 1.1357650458126305,
+      "spread_z_score": 1.135765045812622,
       "is_abnormal": false
     },
     {
@@ -1466,7 +1454,7 @@
       "retail_avg": 2.2894995571642838,
       "brent_eur": 0.6462,
       "spread": 1.6432995571642839,
-      "spread_z_score": 1.6360399867267925,
+      "spread_z_score": 1.6360399867267834,
       "is_abnormal": false
     },
     {
@@ -1474,7 +1462,7 @@
       "retail_avg": 2.285045636460606,
       "brent_eur": 0.6571,
       "spread": 1.6279456364606062,
-      "spread_z_score": 1.183253668551855,
+      "spread_z_score": 1.1832536685518529,
       "is_abnormal": false
     },
     {
@@ -1482,7 +1470,7 @@
       "retail_avg": 2.3038329431626954,
       "brent_eur": 0.7039,
       "spread": 1.5999329431626954,
-      "spread_z_score": 0.48833681931552453,
+      "spread_z_score": 0.48833681931552364,
       "is_abnormal": false
     },
     {
@@ -1490,7 +1478,7 @@
       "retail_avg": 2.3002902193859627,
       "brent_eur": 0.721,
       "spread": 1.5792902193859626,
-      "spread_z_score": -0.02233899381126575,
+      "spread_z_score": -0.02233899381126571,
       "is_abnormal": false
     },
     {
@@ -1498,7 +1486,7 @@
       "retail_avg": 2.3161899932944783,
       "brent_eur": 0.721,
       "spread": 1.5951899932944782,
-      "spread_z_score": 0.3717981362481851,
+      "spread_z_score": 0.3717981362481844,
       "is_abnormal": false
     },
     {
@@ -1506,7 +1494,7 @@
       "retail_avg": 2.32188273606559,
       "brent_eur": 0.721,
       "spread": 1.6008827360655897,
-      "spread_z_score": 0.5059805290128484,
+      "spread_z_score": 0.5059805290128474,
       "is_abnormal": false
     },
     {
@@ -1514,7 +1502,7 @@
       "retail_avg": 2.316054236050633,
       "brent_eur": 0.7203,
       "spread": 1.5957542360506332,
-      "spread_z_score": 0.36347891632574497,
+      "spread_z_score": 0.3634789163257443,
       "is_abnormal": false
     },
     {
@@ -1522,7 +1510,7 @@
       "retail_avg": 2.3222634116147867,
       "brent_eur": 0.6944,
       "spread": 1.6278634116147868,
-      "spread_z_score": 1.1661131975570727,
+      "spread_z_score": 1.1661131975570707,
       "is_abnormal": false
     },
     {
@@ -1530,7 +1518,7 @@
       "retail_avg": 2.312668271181574,
       "brent_eur": 0.6734,
       "spread": 1.639268271181574,
-      "spread_z_score": 1.3883050098803695,
+      "spread_z_score": 1.3883050098803673,
       "is_abnormal": false
     },
     {
@@ -1538,15 +1526,15 @@
       "retail_avg": 2.3162428988827437,
       "brent_eur": 0.6515,
       "spread": 1.6647428988827437,
-      "spread_z_score": 1.8793385947340209,
+      "spread_z_score": 1.8793385947340182,
       "is_abnormal": false
     },
     {
       "date": "2026-10-30",
-      "retail_avg": 2.31066690960933,
+      "retail_avg": 2.3106669096093304,
       "brent_eur": 0.6764,
-      "spread": 1.6342669096093299,
-      "spread_z_score": 1.0858570537934673,
+      "spread": 1.6342669096093303,
+      "spread_z_score": 1.0858570537934764,
       "is_abnormal": false
     },
     {
@@ -1554,7 +1542,7 @@
       "retail_avg": 2.318608808468633,
       "brent_eur": 0.6764,
       "spread": 1.642208808468633,
-      "spread_z_score": 1.3038144230935091,
+      "spread_z_score": 1.3038144230935065,
       "is_abnormal": false
     }
   ],
@@ -1569,10 +1557,10 @@
     },
     {
       "date": "2026-10-02",
-      "retail_avg": 2.2066860737791627,
+      "retail_avg": 2.206686073779163,
       "brent_eur": 0.7593,
-      "spread": 1.4473860737791626,
-      "spread_z_score": -0.7071067811865482,
+      "spread": 1.447386073779163,
+      "spread_z_score": -0.7071067811865468,
       "is_abnormal": false
     },
     {
@@ -1580,7 +1568,7 @@
       "retail_avg": 2.2078523657067795,
       "brent_eur": 0.7593,
       "spread": 1.4485523657067794,
-      "spread_z_score": -0.5683943646675378,
+      "spread_z_score": -0.5683943646675403,
       "is_abnormal": false
     },
     {
@@ -1588,15 +1576,15 @@
       "retail_avg": 2.2135978640993077,
       "brent_eur": 0.7593,
       "spread": 1.4542978640993076,
-      "spread_z_score": -0.42332277182972833,
+      "spread_z_score": -0.42332277182973016,
       "is_abnormal": false
     },
     {
       "date": "2026-10-05",
-      "retail_avg": 2.2023068216677486,
+      "retail_avg": 2.202306821667748,
       "brent_eur": 0.7046,
-      "spread": 1.4977068216677485,
-      "spread_z_score": 0.3251733348447027,
+      "spread": 1.497706821667748,
+      "spread_z_score": 0.3251733348446951,
       "is_abnormal": false
     },
     {
@@ -1604,7 +1592,7 @@
       "retail_avg": 2.2056243254888916,
       "brent_eur": 0.7001,
       "spread": 1.5055243254888917,
-      "spread_z_score": 0.441136379994578,
+      "spread_z_score": 0.44113637999457994,
       "is_abnormal": false
     },
     {
@@ -1612,7 +1600,7 @@
       "retail_avg": 2.20933304682962,
       "brent_eur": 0.7091,
       "spread": 1.5002330468296203,
-      "spread_z_score": 0.300691167204221,
+      "spread_z_score": 0.3006911672042224,
       "is_abnormal": false
     },
     {
@@ -1620,7 +1608,7 @@
       "retail_avg": 2.229741730779684,
       "brent_eur": 0.732,
       "spread": 1.497741730779684,
-      "spread_z_score": 0.22620161319684723,
+      "spread_z_score": 0.22620161319684826,
       "is_abnormal": false
     },
     {
@@ -1628,7 +1616,7 @@
       "retail_avg": 2.2378110178285775,
       "brent_eur": 0.7298,
       "spread": 1.5080110178285775,
-      "spread_z_score": 0.46209804241291874,
+      "spread_z_score": 0.4620980424129207,
       "is_abnormal": false
     },
     {
@@ -1636,7 +1624,7 @@
       "retail_avg": 2.2329938674773557,
       "brent_eur": 0.7298,
       "spread": 1.5031938674773557,
-      "spread_z_score": 0.31306436828049183,
+      "spread_z_score": 0.3130643682804931,
       "is_abnormal": false
     },
     {
@@ -1644,7 +1632,7 @@
       "retail_avg": 2.2356947801605047,
       "brent_eur": 0.7298,
       "spread": 1.5058947801605047,
-      "spread_z_score": 0.37198225933241397,
+      "spread_z_score": 0.3719822593324155,
       "is_abnormal": false
     },
     {
@@ -1652,15 +1640,15 @@
       "retail_avg": 2.2250639337655,
       "brent_eur": 0.731,
       "spread": 1.4940639337655002,
-      "spread_z_score": 0.01355446367009175,
+      "spread_z_score": 0.013554463670091808,
       "is_abnormal": false
     },
     {
       "date": "2026-10-13",
-      "retail_avg": 2.234200089765847,
+      "retail_avg": 2.2342000897658476,
       "brent_eur": 0.7071,
-      "spread": 1.527100089765847,
-      "spread_z_score": 0.9783532769790821,
+      "spread": 1.5271000897658475,
+      "spread_z_score": 0.9783532769790988,
       "is_abnormal": false
     },
     {
@@ -1668,7 +1656,7 @@
       "retail_avg": 2.2282979024851066,
       "brent_eur": 0.711,
       "spread": 1.5172979024851068,
-      "spread_z_score": 0.634646687544265,
+      "spread_z_score": 0.6346466875442665,
       "is_abnormal": false
     },
     {
@@ -1676,7 +1664,7 @@
       "retail_avg": 2.214825464858954,
       "brent_eur": 0.7091,
       "spread": 1.505725464858954,
-      "spread_z_score": 0.25080080472842503,
+      "spread_z_score": 0.25080080472842564,
       "is_abnormal": false
     },
     {
@@ -1684,7 +1672,7 @@
       "retail_avg": 2.20174045041544,
       "brent_eur": 0.667,
       "spread": 1.53474045041544,
-      "spread_z_score": 1.1326435282634815,
+      "spread_z_score": 1.132643528263484,
       "is_abnormal": false
     },
     {
@@ -1692,7 +1680,7 @@
       "retail_avg": 2.1965372692113068,
       "brent_eur": 0.667,
       "spread": 1.5295372692113067,
-      "spread_z_score": 0.9076262687042846,
+      "spread_z_score": 0.9076262687042865,
       "is_abnormal": false
     },
     {
@@ -1700,7 +1688,7 @@
       "retail_avg": 2.1963483483178154,
       "brent_eur": 0.667,
       "spread": 1.5293483483178154,
-      "spread_z_score": 0.85715747939533,
+      "spread_z_score": 0.8571574793953317,
       "is_abnormal": false
     },
     {
@@ -1708,7 +1696,7 @@
       "retail_avg": 2.1949067555768504,
       "brent_eur": 0.6658,
       "spread": 1.5291067555768505,
-      "spread_z_score": 0.8115603526938965,
+      "spread_z_score": 0.8115603526938979,
       "is_abnormal": false
     },
     {
@@ -1716,7 +1704,7 @@
       "retail_avg": 2.199175294960254,
       "brent_eur": 0.6462,
       "spread": 1.552975294960254,
-      "spread_z_score": 1.4800522421803817,
+      "spread_z_score": 1.4800522421803841,
       "is_abnormal": false
     },
     {
@@ -1724,7 +1712,7 @@
       "retail_avg": 2.184300565967832,
       "brent_eur": 0.6571,
       "spread": 1.527200565967832,
-      "spread_z_score": 0.6206156309867314,
+      "spread_z_score": 0.6206156309867324,
       "is_abnormal": false
     },
     {
@@ -1732,7 +1720,7 @@
       "retail_avg": 2.194725170539473,
       "brent_eur": 0.7039,
       "spread": 1.4908251705394728,
-      "spread_z_score": -0.5637471411049277,
+      "spread_z_score": -0.5637471411049286,
       "is_abnormal": false
     },
     {
@@ -1740,7 +1728,7 @@
       "retail_avg": 2.1863659796582597,
       "brent_eur": 0.721,
       "spread": 1.4653659796582597,
-      "spread_z_score": -1.3293161450560953,
+      "spread_z_score": -1.329316145056097,
       "is_abnormal": false
     },
     {
@@ -1748,7 +1736,7 @@
       "retail_avg": 2.193722628987768,
       "brent_eur": 0.721,
       "spread": 1.4727226289877677,
-      "spread_z_score": -1.0390133764250877,
+      "spread_z_score": -1.039013376425089,
       "is_abnormal": false
     },
     {
@@ -1756,7 +1744,7 @@
       "retail_avg": 2.193733697009408,
       "brent_eur": 0.721,
       "spread": 1.4727336970094078,
-      "spread_z_score": -0.9963647433337747,
+      "spread_z_score": -0.996364743333776,
       "is_abnormal": false
     },
     {
@@ -1764,7 +1752,7 @@
       "retail_avg": 2.185261122064289,
       "brent_eur": 0.7203,
       "spread": 1.464961122064289,
-      "spread_z_score": -1.1910281049172313,
+      "spread_z_score": -1.1910281049172329,
       "is_abnormal": false
     },
     {
@@ -1772,7 +1760,7 @@
       "retail_avg": 2.1732837751291125,
       "brent_eur": 0.6944,
       "spread": 1.4788837751291126,
-      "spread_z_score": -0.7184351199051445,
+      "spread_z_score": -0.7184351199051453,
       "is_abnormal": false
     },
     {
@@ -1780,15 +1768,15 @@
       "retail_avg": 2.1626103781845103,
       "brent_eur": 0.6734,
       "spread": 1.4892103781845103,
-      "spread_z_score": -0.37264872399349136,
+      "spread_z_score": -0.3726487239934918,
       "is_abnormal": false
     },
     {
       "date": "2026-10-29",
-      "retail_avg": 2.1675322591740906,
+      "retail_avg": 2.16753225917409,
       "brent_eur": 0.6515,
-      "spread": 1.5160322591740907,
-      "spread_z_score": 0.5089273459430246,
+      "spread": 1.5160322591740902,
+      "spread_z_score": 0.5089273459430103,
       "is_abnormal": false
     },
     {
@@ -1796,7 +1784,7 @@
       "retail_avg": 2.1634283876519516,
       "brent_eur": 0.6764,
       "spread": 1.4870283876519514,
-      "spread_z_score": -0.4600818960041385,
+      "spread_z_score": -0.4600818960041392,
       "is_abnormal": false
     },
     {
@@ -1804,7 +1792,7 @@
       "retail_avg": 2.169312187986171,
       "brent_eur": 0.6764,
       "spread": 1.492912187986171,
-      "spread_z_score": -0.19674779066280923,
+      "spread_z_score": -0.19674779066281786,
       "is_abnormal": false
     }
   ],
